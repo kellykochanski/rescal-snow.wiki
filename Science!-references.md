@@ -1,4 +1,4 @@
-The following page contains a quick list of references introducing scientific concepts which motivate the project, and relevant mathematical background. Most articles are open-access.
+The following page contains a quick list of references. These introduce the scientific concepts which motivate the project, and provide relevant mathematical background. Most articles are open-access, and selected for readability.
 
 ### ReSCAL and cellular automata
 [A real‐space cellular automaton laboratory (Rozier & Narteau, 2014)](https://onlinelibrary.wiley.com/doi/full/10.1002/esp.3479) | Paper presenting ReSCAL. Demonstrations of cellular automaton transitions, lattice gas fluid dynamics modelling, and avalanching for sand dunes.
