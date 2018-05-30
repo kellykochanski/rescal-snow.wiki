@@ -4,6 +4,7 @@ Rescal-snow is a branch of the 3D-multiphysics Real-space Cellular Automaton Lab
 
 ### Self-organized snow surfaces
 Wind-blown snow self-organizes. It forms ripples, dunes (in video below), and anvil-shaped features called sastrugi.
+
 [![IMAGE ALT TEXT](http://img.youtube.com/vi/5Fl_KQrKYIc/0.jpg)](https://www.youtube.com/watch?v=5Fl_KQrKYIc "Wind around the world")
 
 These features cover a large fraction of the surface of the Earth, on ice sheets, sea ice, and polar tundra. They roughen the surface, which changes its energy balances and interactions with the global atmosphere and climate. 
