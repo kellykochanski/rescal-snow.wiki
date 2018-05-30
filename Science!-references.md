@@ -16,8 +16,8 @@ The following two papers are older reviews for the curious:
 
 [Studies on interaction of wind and dry snow surface (Kobayashi 1979)](https://eprints.lib.hokudai.ac.jp/dspace/bitstream/2115/20242/1/A29_p1-64.pdf) | Long paper full of clever experiments and insights; skim photos and schematics. Good reference alongside Filhol & Sturm if you see an interesting feature and want to know if anyone has thought about if before.
 
-### ReSCAL models sand dunes
-These papers present examples of the types of studies we might do on snow dunes.
+### Sand dunes
+These papers, generated using ReSCAL, are examples of types of studies we might do on snow dunes.
 
 [Phase diagrams of dune shape and orientation depending on sand availability (Gao et al, 2015)](https://www.nature.com/articles/srep14677) | Example parameter space exploration, validated with study of satellite photos of dunes in the Sahara.
 
