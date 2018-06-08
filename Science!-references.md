@@ -1,9 +1,11 @@
 The following page contains a quick list of references. These introduce the scientific concepts which motivate the project, and provide relevant mathematical background. Most articles are open-access, and selected for readability.
 
-### ReSCAL and cellular automata
+### What is ReSCAL?
 [A real‐space cellular automaton laboratory (Rozier & Narteau, 2014)](https://onlinelibrary.wiley.com/doi/full/10.1002/esp.3479) | Paper presenting ReSCAL. Demonstrations of cellular automaton transitions, lattice gas fluid dynamics modelling, and avalanching for sand dunes.
 
-[Setting the length and time scales of a cellular automaton dune model from the analysis of superimposed bed forms (Narteau et al, 2009)](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2008JF001127) | How do you compare the size and speed of a modeled dune to a real one? Turns out that's a tricky question with an empirical answer. Paper also reviews cellular automaton mechanics and linear stability analysis.
+[Setting the length and time scales of a cellular automaton dune model from the analysis of superimposed bed forms (Narteau et al, 2009)](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2008JF001127) | First paper presenting ReSCAL. How do you compare the size and speed of a modeled dune to a real one? Turns out that's a tricky question with an empirical answer. Paper also reviews cellular automaton mechanics and linear stability analysis.
+
+[Mean sediment residence time in barchan dunes (Zhang et al 2014)](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1002/2013JF002833) | Sample parameters scaling ReSCAL for a range of real dunes (Table 2).
 
 ### Snow bedforms
 [Snow bedforms: a review, new data and a formation model (Filhol & Sturm, 2015)](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1002/2015JF003529) | Sections 1 and 2 present an excellent overview, with photos and descriptions of snow bedforms, as well as a brief summary of their effects on climate.
@@ -16,7 +18,7 @@ The following two papers are older reviews for the curious:
 
 [Studies on interaction of wind and dry snow surface (Kobayashi 1979)](https://eprints.lib.hokudai.ac.jp/dspace/bitstream/2115/20242/1/A29_p1-64.pdf) | Long paper full of clever experiments and insights; skim photos and schematics. Good reference alongside Filhol & Sturm if you see an interesting feature and want to know if anyone has thought about if before.
 
-### Sand dunes
+### Sand dunes / past papers using ReSCAL
 These papers, generated using ReSCAL, are examples of types of studies we might do on snow dunes.
 
 [Phase diagrams of dune shape and orientation depending on sand availability (Gao et al, 2015)](https://www.nature.com/articles/srep14677) | Example parameter space exploration, validated with study of satellite photos of dunes in the Sahara.
